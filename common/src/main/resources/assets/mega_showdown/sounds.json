@@ -19,6 +19,16 @@
       "mega_showdown:z_move"
     ]
   },
+  "ultraburst": {
+    "sounds": [
+      "mega_showdown:ultra_burst_full"
+    ]
+  },
+  "prismfusion": {
+    "sounds": [
+      "mega_showdown:necrozma_prism_fusion"
+    ]
+  },
   "form_change_basic": {
     "sounds": [
       "mega_showdown:form_change_basic"

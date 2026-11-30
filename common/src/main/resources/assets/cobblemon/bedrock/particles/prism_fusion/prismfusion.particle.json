@@ -32,9 +32,18 @@
 					"effect": "cobblemon:prismfusion_burst",
 					"type": "emitter"
 				}
+			},
+			"event_sound": {
+				"sound_effect": {
+					"event_name": "mega_showdown:prismfusion"
+				}
 			}
 		},
 		"components": {
+			"minecraft:emitter_local_space": {
+				"position": true,
+				"rotation": true
+			},
 			"minecraft:emitter_rate_steady": {
 				"spawn_rate": 4,
 				"max_particles": 100
@@ -43,7 +52,7 @@
 				"active_time": 6
 			},
 			"minecraft:emitter_lifetime_events": {
-				"creation_event": "event_godrays",
+				"creation_event": ["event_godrays", "event_sound"],
 				"timeline": {
 					"0.50": "event_sphere",
 					"4.40": ["event_ring", "event_burst"]
