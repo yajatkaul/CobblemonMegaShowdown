@@ -1,0 +1,205 @@
+{
+  "timeline": [
+    {
+      "type": "add_holds",
+      "holds": ["effects"]
+    },
+    {
+      "type": "animation",
+      "animation": ["lightthatburnsthesky", "special"],
+      "delay": 0.75
+    },
+    {
+      "type": "sequence",
+      "keyframes": [
+	    {
+		  "type": "pause",
+		  "pause": 2.0
+		},
+		{
+          "type": "entity_molang",
+          "entityCondition": "q.entity.is_user == true",
+          "expressions": [
+            "q.sound('move.lightthatburnsthesky.rays');"
+          ]
+        },
+	    {
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_godrays",
+          "locators": ["target"]
+        },
+		{
+		  "type": "pause",
+		  "pause": 3.0
+		},
+		{
+          "type": "entity_molang",
+          "entityCondition": "q.entity.is_user == true",
+          "expressions": [
+            "q.sound('move.lightthatburnsthesky.crystal');"
+          ]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_icon",
+          "locators": ["target"]
+        },
+		{
+		  "type": "pause",
+		  "pause": 1.0
+		},
+		{
+          "type": "entity_molang",
+          "entityCondition": "q.entity.is_user == true",
+          "expressions": [
+            "q.sound('move.lightthatburnsthesky.title');"
+          ]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_icon2",
+          "locators": ["target"]
+        },
+		{
+		  "type": "pause",
+		  "pause": 2.0
+		},
+		{
+          "type": "entity_molang",
+          "entityCondition": "q.entity.is_user == true",
+          "expressions": [
+            "q.sound('move.lightthatburnsthesky.charge');"
+          ]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_charge",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_charge2",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_charge3",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_charge4",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_actorball",
+          "locators": ["special", "target"]
+        },
+		{
+		  "type": "pause",
+		  "pause": 4.0
+		},
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_actorball2",
+          "locators": ["special", "target"]
+        },
+		{
+		  "type": "pause",
+		  "pause": 2
+		},
+		{
+          "type": "entity_molang",
+          "entityCondition": "q.entity.is_user == true",
+          "expressions": [
+            "q.sound('move.lightthatburnsthesky.orb');"
+          ]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_gigacharge",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_ring",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_actorball3",
+          "locators": ["special", "target"]
+        },
+		{
+		  "type": "pause",
+		  "pause": 1.0
+		},
+		{
+          "type": "entity_molang",
+          "entityCondition": "q.entity.is_user == true",
+          "expressions": [
+            "q.sound('move.lightthatburnsthesky.orb2');"
+          ]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_gigacharge",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_ring2",
+          "locators": ["special", "target"]
+        },
+		{
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_actorball4",
+          "locators": ["special", "target"]
+        },
+		{
+		  "type": "pause",
+		  "pause": 1.5
+		},
+		{
+          "type": "entity_molang",
+          "entityCondition": "q.entity.is_user == true",
+          "expressions": [
+            "q.sound('move.lightthatburnsthesky.launch');"
+          ]
+        },
+        {
+          "type": "entity_particles",
+          "effect": "cobblemon:lightthatburnsthesky_actorball5",
+          "locators": ["special", "target"],
+          "targetLocators": ["target"]
+        }
+      ]
+    },
+    {
+      "type": "pause",
+      "pause": 0.5
+    },
+    {
+      "type": "entity_particles",
+      "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+      "effect": "cobblemon:lightthatburnsthesky_explosion",
+      "locators": ["target"]
+    },
+	{
+      "type": "entity_molang",
+      "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+      "expressions": [
+        "q.sound('move.lightthatburnsthesky.impact');"
+      ]
+    },
+    {
+      "type": "remove_holds",
+      "holds": ["effects"]
+    },
+    {
+      "type": "pause",
+      "pause": 3.05
+    }
+  ]
+}

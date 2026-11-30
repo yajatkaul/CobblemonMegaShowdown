@@ -12,6 +12,18 @@
     -20
   ],
   "animations": {
+	  "cry": "q.bedrock_stateful('necrozma_ultra', 'cry')",
+      "recoil": "q.bedrock_stateful('necrozma_ultra', 'recoil')",
+      "physical": "q.bedrock_primary('necrozma_ultra', 'physical', q.curve('symmetrical_wide'))",
+      "special": "q.bedrock_primary('necrozma_ultra', 'special', q.curve('symmetrical_wide'))",
+      "air_physical": "q.bedrock_primary('necrozma_ultra', 'air_physical', q.curve('symmetrical_wide'))",
+      "air_special": "q.bedrock_primary('necrozma_ultra', 'air_special', q.curve('symmetrical_wide'))",
+      "status": "q.bedrock_primary('necrozma_ultra', 'status', q.curve('symmetrical_wide'))",
+      "sunsteelstrike": "q.bedrock_primary('necrozma_ultra', 'sunsteelstrike', q.curve('symmetrical_wide'))",
+      "moongeistbeam": "q.bedrock_primary('necrozma_ultra', 'moongeistbeam', q.curve('symmetrical_wide'))",
+      "photongeyser": "q.bedrock_primary('necrozma_ultra', 'photongeyser', q.curve('symmetrical_wide'))",
+      "lightthatburnsthesky": "q.bedrock_primary('necrozma_ultra', 'lightthatburnsthesky', q.curve('symmetrical_wide'))",	  
+	  "formchange": "q.bedrock_primary('necrozma_ultra', 'formchange', q.curve('symmetrical_wide'))"
   },
   "poses": {
     "battle-standing": {
@@ -153,6 +165,11 @@
       "isBattle": false,
       "animations": [
         "q.bedrock('necrozma_ultra', 'ground_idle')"
+      ]
+    },
+	"sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('necrozma_ultra', 'sleep')"
       ]
     }
   }

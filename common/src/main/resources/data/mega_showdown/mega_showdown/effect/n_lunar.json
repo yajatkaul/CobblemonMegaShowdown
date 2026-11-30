@@ -1,20 +1,25 @@
 {
   "minecraft": {
-    "particle_apply": "minecraft:end_rod",
+    "particle_apply": "minecraft:ash",
+    "particle_revert": "minecraft:ash",
+    "sound_revert": {
+      "sound_id": "minecraft:block.amethyst_block.chime"
+    },
     "sound_apply": {
       "sound_id": "minecraft:block.amethyst_block.chime"
     },
     "animations": {
+      "animations_revert": ["cry"],
       "animations_apply": ["cry"]
     }
   },
   "snowstorm": {
-    "source_revert": ["root"],
-    "particle_revert": "cobblemon:prism_fusion_dawn",
-    "revert_after": 6,
+    "source_apply": ["root"],
+    "particle_apply": "cobblemon:prismfusion",
+    "apply_after": 4.5,
     "animations": {
-      "revert_delay": 6.1,
-      "animations_revert": ["cry"]
+      "apply_delay": 5,
+      "animations_apply": ["cry"]
     }
   }
 }
