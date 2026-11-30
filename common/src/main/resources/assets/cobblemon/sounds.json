@@ -495,5 +495,32 @@
   },
   "pokemon.virizion.cry": {
     "sounds": ["cobblemon:pokemon/virizion/virizion_cry"]
+  },
+  "necrozmaultra.mp3": {
+    "sounds": [ { "name": "cobblemon:pokemon/necrozma/necrozma_ultra_cry", "volume": 0.7 } ]
+  },
+  "move.lightthatburnsthesky.rays": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_01_rays", "volume": 1.0 } ]
+  },
+  "move.lightthatburnsthesky.crystal": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_02_crystal", "volume": 1.0 } ]
+  },
+  "move.lightthatburnsthesky.title": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_03_title", "volume": 1.0 } ]
+  },
+  "move.lightthatburnsthesky.charge": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_04_charge", "volume": 1.0 } ]
+  },
+  "move.lightthatburnsthesky.orb": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_05_orb_growth", "volume": 1.0 } ]
+  },
+  "move.lightthatburnsthesky.orb2": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_06_charge_surge", "volume": 1.0 } ]
+  },
+  "move.lightthatburnsthesky.launch": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_07_launch", "volume": 1.0 } ]
+  },
+  "move.lightthatburnsthesky.impact": {
+    "sounds": [ { "name": "cobblemon:move/lightthatburnsthesky/light_that_burns_the_sky_08_impact", "volume": 1.0 } ]
   }
 }

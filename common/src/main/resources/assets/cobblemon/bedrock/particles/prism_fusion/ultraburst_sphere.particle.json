@@ -1,0 +1,53 @@
+{
+	"format_version": "1.10.0",
+	"particle_effect": {
+		"description": {
+			"identifier": "cobblemon:ultraburst_sphere",
+			"basic_render_parameters": {
+				"material": "particles_blend",
+				"texture": "textures/particles/white_ball"
+			}
+		},
+		"components": {
+			"minecraft:emitter_rate_instant": {
+				"num_particles": 700
+			},
+			"minecraft:emitter_lifetime_once": {
+				"active_time": 5
+			},
+			"minecraft:emitter_shape_sphere": {
+				"offset": [0, 2, 0],
+				"radius": "math.random(0.7,1.1)",
+				"surface_only": true,
+				"direction": "outwards"
+			},
+			"minecraft:particle_lifetime_expression": {
+				"max_lifetime": 4
+			},
+			"minecraft:particle_initial_speed": 1,
+			"minecraft:particle_motion_dynamic": {},
+			"minecraft:particle_appearance_billboard": {
+				"size": ["(variable.particle_age*0.35)", "(variable.particle_age*0.35)"],
+				"facing_camera_mode": "rotate_xyz",
+				"uv": {
+					"texture_width": 16,
+					"texture_height": 16,
+					"uv": [0, 0],
+					"uv_size": [16, 16]
+				}
+			},
+			"minecraft:particle_appearance_tinting": {
+				"color": {
+					"interpolant": "v.particle_age / v.particle_lifetime * v.particle_random_4",
+					"gradient": {
+						"0.0": "#FFFB9800",
+						"0.19": "#FFFBD700",
+						"0.48": "#FFF9E150",
+						"0.78": "#FFFBEC77",
+						"1.0": "#FFF0E499"
+					}
+				}
+			}
+		}
+	}
+}

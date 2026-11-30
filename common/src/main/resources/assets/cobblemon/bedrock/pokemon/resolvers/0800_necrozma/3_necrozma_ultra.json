@@ -13,7 +13,7 @@
         {
           "name": "glow",
           "emissive": true,
-          "texture": "cobblemon:textures/pokemon/0800_necrozma/necrozma_ultra.png",
+          "texture": "cobblemon:textures/pokemon/0800_necrozma/necrozma_ultra_emissive.png",
           "translucent": false
         },
         {
@@ -32,7 +32,7 @@
         {
           "name": "glow",
           "emissive": true,
-          "texture": "cobblemon:textures/pokemon/0800_necrozma/necrozma_ultra_shiny.png",
+          "texture": "cobblemon:textures/pokemon/0800_necrozma/necrozma_ultra_shiny_emissive.png",
           "translucent": false
         },
         {
