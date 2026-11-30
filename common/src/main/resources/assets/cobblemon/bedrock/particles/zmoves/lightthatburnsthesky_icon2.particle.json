@@ -37,10 +37,10 @@
 				"size": ["3.8 * variable.size", "2 * variable.size"],
 				"facing_camera_mode": "rotate_xyz",
 				"uv": {
-					"texture_width": 1983,
-					"texture_height": 793,
+					"texture_width": 320,
+					"texture_height": 128,
 					"uv": [0, 0],
-					"uv_size": [1983, 793]
+					"uv_size": [320, 128]
 				}
 			},
 			"minecraft:particle_appearance_tinting": {
