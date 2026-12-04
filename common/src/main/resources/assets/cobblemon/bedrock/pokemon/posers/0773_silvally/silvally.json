@@ -1,83 +1,110 @@
 {
-  "head": "neck5",
-  "portraitScale": 1,
-  "portraitTranslation": [
-    0,
-    1,
-    0
-  ],
-  "profileScale": 0.7,
-  "profileTranslation": [
-    0,
-    1,
-    0
-  ],
+  "portraitScale": 1.61,
+  "portraitTranslation": [ -0.63, 1.19, 0],
+  "profileScale": 0.55,
+  "profileTranslation": [ 0, 0.96, 0],
+  "rootBone": "silvally",
+  "firstPersonCameraOffset": {
+    "seat_1": [0, 0.45, 0]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [0, 0.35, 0],
+    "seat_1_reverse": [0, 0.35, 0]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [0, 0.35, 0],
+    "seat_1_reverse": [0, 0.35, 0]
+  },
   "animations": {
-    "faint": "q.bedrock_primary('silvally', 'faint', q.curve('one'))",
     "cry": "q.bedrock_stateful('silvally', 'cry')",
-    "physical": "q.bedrock_primary('silvally', 'physical', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_stateful('silvally', 'cry')",
+    "recoil": "q.bedrock_stateful('silvally', 'recoil')",
     "special": "q.bedrock_primary('silvally', 'special', q.curve('symmetrical_wide'))",
-    "status": "q.bedrock_stateful('silvally', 'cry', q.curve('symmetrical_wide'))"
+    "physical": "q.bedrock_primary('silvally', 'physical', q.curve('symmetrical_wide'))",
+    "multiattack": "q.bedrock_primary('silvally', 'physical', q.curve('symmetrical_wide'))"
   },
   "poses": {
-    "battle-standing": {
-      "poseTypes": [
-        "STAND"
-      ],
-      "isBattle": true,
-      "animations": [
-        "q.look('head', 1, 1, 45, -45, 70, -70)",
-        "q.bedrock('silvally', 'battle_idle')"
-      ]
-    },
     "standing": {
-      "poseTypes": [
-        "STAND",
-        "NONE",
-        "PORTRAIT",
-        "PROFILE"
-      ],
+      "poseName": "standing",
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
       "isBattle": false,
+      "condition": "!q.in_air",
+      "transformTicks": 10,
       "animations": [
-        "look",
+        "q.look('head')",
         "q.bedrock('silvally', 'ground_idle')"
       ],
       "quirks": [
-        "q.bedrock_quirk('silvally', 'blink')"
+        "q.bedrock_quirk('silvally', 'blink', 2, 5, 1)",
+        "q.bedrock_quirk('silvally', 'quirk', 6, 16, 1)",
+        "q.bedrock_quirk('silvally', 'quirk_disc', 8, 25, 1)"
       ]
     },
-    "walking": {
-      "poseTypes": [
-        "WALK"
-      ],
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "condition": "!q.in_air",
       "animations": [
-        "look",
-        "q.bedrock('silvally', 'ground_walk')"
-      ],
-      "quirks": [
-        "q.bedrock_quirk('silvally', 'blink')"
-      ]
-    },
-    "float": {
-      "poseTypes": [
-        "FLOAT"
-      ],
-      "animations": [
+        "q.look('head')",
+        "q.bedrock('silvally', 'angry')",
         "q.bedrock('silvally', 'ground_idle')"
       ],
       "quirks": [
-        "q.bedrock_quirk('silvally', 'blink')"
+        "q.bedrock_quirk('silvally', 'blink', 2, 5, 1)",
+        "q.bedrock_quirk('silvally', 'quirk', 6, 16, 1)",
+        "q.bedrock_quirk('silvally', 'quirk_disc', 8, 25, 1)"
       ]
     },
-    "swim": {
-      "poseTypes": [
-        "SWIM"
-      ],
+    "in-air": {
+      "poseTypes": ["STAND", "WALK"],
+      "isBattle": false,
+      "condition": "q.in_air && q.is_ridden",
+      "transformTicks": 5,
+      "transformToTicks": 5,
       "animations": [
-        "q.bedrock('silvally', 'ground_walk')"
+        "q.look('head')",
+        "q.bedrock('silvally', 'ride_jump')",
+        "q.bedrock('silvally', 'ride_ground_run')"
+      ]
+    },
+    "walk": {
+      "poseName": "walk",
+      "poseTypes": ["WALK"],
+      "isBattle": false,
+      "condition": "!q.in_air && !q.is_sprinting",
+      "transformTicks": 5,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('silvally', 'ground_walk')",
+        {
+          "condition": "q.is_ridden && q.has_entity",
+          "animation": "q.bedrock('silvally', 'ride_ground_walk')"
+        }
       ],
       "quirks": [
-        "q.bedrock_quirk('silvally', 'blink')"
+        "q.bedrock_quirk('silvally', 'blink', 2, 5, 1)",
+        "q.bedrock_quirk('silvally', 'quirk', 6, 16, 1)",
+        "q.bedrock_quirk('silvally', 'quirk_disc', 8, 25, 1)"
+      ]
+    },
+    "run": {
+      "poseName": "run",
+      "poseTypes": ["STAND","WALK"],
+      "isBattle": false,
+      "condition": "!q.in_air && q.is_sprinting",
+      "transformTicks": 5,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('silvally', 'ground_run')",
+        {
+          "condition": "q.is_ridden && q.has_entity",
+          "animation": "q.bedrock('silvally', 'ride_ground_run')"
+        }
+      ],
+      "quirks": [
+        "q.bedrock_quirk('silvally', 'blink', 2, 5, 1)",
+        "q.bedrock_quirk('silvally', 'quirk', 6, 16, 1)",
+        "q.bedrock_quirk('silvally', 'quirk_disc', 8, 25, 1)"
       ]
     }
   }

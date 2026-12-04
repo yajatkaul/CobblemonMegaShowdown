@@ -1,28 +1,43 @@
 {
   "target": "cobblemon:typenull",
   "implemented": true,
-  "baseScale": 1,
+  "baseScale": 0.88,
   "hitbox": {
-    "width": 2,
-    "height": 3,
+    "width": 1.45,
+    "height": 1.9,
     "fixed": false
   },
   "behaviour": {
+    "herd": {
+      "maxSize": 2,
+      "toleratedLeaders": [
+        {
+          "pokemon": "typenull",
+          "tier": 1
+        },
+        {
+          "pokemon": "silvally",
+          "tier": 2
+        }
+      ]
+    },
     "moving": {
       "canLook": true,
       "walk": {
-        "walkSpeed": 0.4,
-        "canWalk": true,
-        "avoidsLand": false
-      },
-      "fly": {
-        "canFly": false
+        "walkSpeed": 0.14
       },
       "swim": {
-        "swimSpeed": 0.3,
-        "canSwimInWater": false,
-        "canBreatheUnderwater": false
+        "avoidsWater": true
       }
+    },
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": true,
+      "willFlee": false
+    },
+    "resting": {
+      "drowsyChance": 0.0333,
+      "rouseChance": 0.0042
     }
   },
   "riding": {
@@ -31,11 +46,11 @@
         "key": "cobblemon:land/horse",
         "rideSounds": [],
         "stats": {
-          "ACCELERATION": "30-60",
-          "JUMP": "30-65",
-          "SKILL": "40-70",
-          "SPEED": "20-40",
-          "STAMINA": "60-95"
+          "ACCELERATION": "70-90",
+          "JUMP": "25-45",
+          "SKILL": "45-85",
+          "SPEED": "40-65",
+          "STAMINA": "45-100"
         }
       }
     },

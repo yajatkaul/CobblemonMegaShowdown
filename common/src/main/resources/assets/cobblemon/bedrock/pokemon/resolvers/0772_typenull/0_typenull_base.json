@@ -9,10 +9,18 @@
       "texture": "cobblemon:textures/pokemon/0772_typenull/typenull.png"
     },
     {
-      "aspects": [
-        "shiny"
-      ],
+      "aspects": ["shiny"],
       "texture": "cobblemon:textures/pokemon/0772_typenull/typenull_shiny.png"
+    },
+    {
+      "aspects": ["alpha_eyes"],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0772_typenull/typenull_alpha.png",
+          "emissive": true
+        }
+      ]
     }
   ]
 }
