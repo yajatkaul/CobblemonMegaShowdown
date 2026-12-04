@@ -1,6 +1,7 @@
 # 1.4.1+1.8.4+1.21.1-release
-### General updates:
-- 
+### General:
+- Added full Type Null & Silvally remodels with new animations _(by Quinn)_
+- Added animations, sounds & particles for Ultra Burst & "Light That Burns The Sky" _(by Quinn & Trey)_
 
 ### Fixes & Miscellaneous:
 - Fixed Heatrans size & hitbox values
