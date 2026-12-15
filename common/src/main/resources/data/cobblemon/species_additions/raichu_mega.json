@@ -1,13 +1,18 @@
 {
   "target": "cobblemon:raichu",
-  "features": ["mega_evolution"],
   "forms": [
     {
       "name": "Mega-X",
       "pokedex": ["cobblemon.species.raichu-mega-x.desc"],
-      "labels": ["gen1", "mega_x"],
+      "labels": [
+        "gen1",
+        "mega_x"
+      ],
       "aspects": ["mega_x"],
-      "abilities": ["electricsurge", "h:electricsurge"],
+      "abilities": [
+        "electricsurge",
+        "h:electricsurge"
+      ],
       "height": 12,
       "weight": 380,
       "battleOnly": true,
@@ -20,11 +25,78 @@
         "special_defence": 95,
         "speed": 110
       },
+      "riding": {
+        "behaviours": {
+          "AIR": {
+            "key": "cobblemon:air/hover",
+            "rideSounds": [
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": false,
+                "playForPassengers": true,
+                "soundLocation": "cobblemon:ride.loop.wind.stereo",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              },
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": true,
+                "playForPassengers": false,
+                "soundLocation": "cobblemon:ride.loop.wind.mono",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              },
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": false,
+                "playForPassengers": true,
+                "soundLocation": "cobblemon:ride.loop.saucer.stereo",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              },
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": true,
+                "playForPassengers": false,
+                "soundLocation": "cobblemon:ride.loop.saucer.mono",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              }
+            ],
+            "stats": {
+              "ACCELERATION": "50-50",
+              "JUMP": "55-55",
+              "SKILL": "80-80",
+              "SPEED": "80-80",
+              "STAMINA": "25-25"
+            }
+          },
+          "LAND": {
+            "key": "cobblemon:land/horse",
+            "canSprint": false,
+            "stats": {
+              "ACCELERATION": "30-30",
+              "JUMP": "15-15",
+              "SKILL": "70-70",
+              "SPEED": "60-60",
+              "STAMINA": "15-15"
+            }
+          }
+        },
+        "seats": [
+          {
+            "locator": "seat_1"
+          }
+        ]
+      },
       "behaviour": {
         "moving": {
           "fly": {
             "canFly": true,
             "flySpeedHorizontal": 0.3
+          },
+          "walk": {
+            "canWalk": true
           }
         }
       }
@@ -32,9 +104,15 @@
     {
       "name": "Mega-Y",
       "pokedex": ["cobblemon.species.raichu-mega-y.desc"],
-      "labels": ["gen1", "mega_y"],
+      "labels": [
+        "gen1",
+        "mega_y"
+      ],
       "aspects": ["mega_y"],
-      "abilities": ["noguard", "h:noguard"],
+      "abilities": [
+        "noguard",
+        "h:noguard"
+      ],
       "height": 10,
       "weight": 260,
       "battleOnly": true,

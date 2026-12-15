@@ -1,0 +1,132 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [-0.2, 0.09, 0],
+  "profileScale": 0.65,
+  "profileTranslation": [0.0, 0.75, 0.0],
+  "rootBone": "raichu",
+  "firstPersonCameraOffset": {
+    "seat_1": [0, 0.5, 0]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [0, 0.5, 0],
+    "seat_1_reverse": [0, 0.5, 0]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [0, 0.5, 0],
+    "seat_1_reverse": [0, 0.5, 0]
+  },
+  "animations": {
+    "faint": "q.bedrock_primary('mega_raichu_x_cap', 'faint', q.curve('one'))",
+    "recoil": "q.bedrock_stateful('mega_raichu_x_cap', 'recoil')",
+    "cry": "q.bedrock_stateful('mega_raichu_x_cap', 'cry')",
+    "volttackle": "q.bedrock_primary('mega_raichu_x_cap', 'volttackle', q.curve('one'))",
+    "physical": "q.bedrock_primary('mega_raichu_x_cap', 'physical', q.curve('one'))",
+    "special": "q.bedrock_primary('mega_raichu_x_cap', 'special', q.curve('one'))",
+    "status": "q.bedrock_primary('mega_raichu_x_cap', 'battle_cry', q.curve('one'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('mega_raichu_x_cap', 'battle_idle')"
+      ],
+      "quirks": ["q.bedrock_quirk('mega_raichu_x_cap', 'blink')"],
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('mega_raichu_x_cap', 'battle_cry', q.curve('one'))"
+      }
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('mega_raichu_x_cap', 'ground_idle')"
+      ],
+      "quirks": ["q.bedrock_quirk('mega_raichu_x_cap', 'blink')"],
+      "condition": "q.has_entity ? !q.is_ridden : 1.0"
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "isTouchingWater": false,
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('mega_raichu_x_cap', 'ground_walk')"
+      ],
+      "quirks": ["q.bedrock_quirk('mega_raichu_x_cap', 'blink')"],
+      "condition": "q.has_entity ? !q.is_ridden : 1.0"
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('mega_raichu_x_cap', 'sleep')"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
+    },
+    "surface-float": {
+      "poseTypes": ["STAND", "FLOAT"],
+      "isTouchingWater": true,
+      "isBattle": false,
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('mega_raichu_x_cap', 'water_surface_idle')"
+      ],
+      "quirks": ["q.bedrock_quirk('mega_raichu_x_cap', 'blink')"],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [0, 7, 0]
+        }
+      ],
+      "condition": "q.has_entity ? !q.is_ridden : 1.0"
+    },
+    "surface-swim": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isTouchingWater": true,
+      "animations": [
+        "q.look('head_ai', 1, 1, 10, -30, 30, -30)",
+        "q.bedrock('mega_raichu_x_cap', 'water_swim')"
+      ],
+      "quirks": ["q.bedrock_quirk('mega_raichu_x_cap', 'blink')"],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [0, 7, 0]
+        }
+      ],
+      "condition": "q.has_entity ? !q.is_ridden : 1.0"
+    },
+    "hover": {
+      "transformTicks": 5,
+      "poseTypes": ["HOVER"],
+      "animations": ["q.bedrock('mega_raichu_x_cap', 'air_idle')"],
+      "condition": "q.has_entity ? !q.is_ridden : 1.0"
+    },
+    "fly": {
+      "transformTicks": 5,
+      "poseTypes": ["FLY"],
+      "animations": ["q.bedrock('mega_raichu_x_cap', 'air_fly')"],
+      "condition": "q.has_entity ? !q.is_ridden : 1.0"
+    },
+    "ride-hover": {
+      "transformTicks": 5,
+      "poseTypes": ["STAND", "HOVER", "FLOAT", "NONE"],
+      "animations": [
+        "q.bedrock('mega_raichu_x_cap', 'air_idle')",
+        "q.bedrock('mega_raichu_x_cap', 'ride_air_fly')"
+      ],
+      "condition": "q.has_entity ? q.is_ridden : 0.0"
+    },
+    "ride-fly": {
+      "transformTicks": 5,
+      "poseTypes": ["WALK", "FLY", "SWIM"],
+      "animations": [
+        "q.bedrock('mega_raichu_x_cap', 'air_fly')",
+        "q.bedrock('mega_raichu_x_cap', 'ride_air_fly')"
+      ],
+      "condition": "q.has_entity ? q.is_ridden : 0.0"
+    }
+  }
+}

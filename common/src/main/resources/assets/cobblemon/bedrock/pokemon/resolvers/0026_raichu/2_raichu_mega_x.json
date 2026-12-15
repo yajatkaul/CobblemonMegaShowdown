@@ -4,28 +4,233 @@
   "variations": [
     {
       "aspects": ["mega_x"],
-      "model": "cobblemon:raichu_mega_x.geo",
-      "poser": "cobblemon:raichu_mega_x",
-      "texture": "cobblemon:textures/pokemon/0026_raichu/raichu_mega_x.png",
+      "poser": "cobblemon:mega_raichu_x",
+      "model": "cobblemon:mega_raichu_x.geo",
+      "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x.png",
       "layers": [
         {
           "name": "emissive",
-          "texture": "cobblemon:textures/pokemon/0026_raichu/raichu_mega_x_emissive.png",
-          "translucent": true,
-          "translucent_cull": true,
-          "emissive": true
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_emissive.png",
+          "emissive": true,
+          "translucent": false
         }
       ]
     },
     {
       "aspects": ["mega_x", "shiny"],
-      "texture": "cobblemon:textures/pokemon/0026_raichu/raichu_mega_x_shiny.png",
+      "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_shiny.png",
       "layers": [
         {
           "name": "emissive",
-          "texture": "cobblemon:textures/pokemon/0026_raichu/raichu_mega_x_shiny_emissive.png",
-          "translucent": true,
-          "translucent_cull": true,
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_emissive_shiny.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-rage_candy_bar"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "original",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_original.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-pewter_crunchies"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "partner",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_partner.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-lava_cookie"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "hoenn",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_hoenn.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-old_gateau"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "sinnoh",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_sinnoh.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-casteliacone"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "unova",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_unova.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-lumiose_galette"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "kalos",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_kalos.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-big_malasada"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "alola",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_alola.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_alola_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-smoked_tail_curry"],
+      "poser": "cobblemon:mega_raichu_x_cap",
+      "layers": [
+        {
+          "name": "world",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_world.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_cap_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-compass"],
+      "layers": [
+        {
+          "name": "captain",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_captain.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_captain_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-shears"],
+      "layers": [
+        {
+          "name": "fluff",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_fluff.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-leather_helmet"],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_detective.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_detective_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-sinister_tea"],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_detective.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_detective_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "cosmetic_item-cocoa_beans"],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_detective.png"
+        },
+        {
+          "name": "cap_emissive",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_detective_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": ["mega_x", "alpha_eyes"],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0026_raichu/mega_raichu_x_alpha.png",
           "emissive": true
         }
       ]

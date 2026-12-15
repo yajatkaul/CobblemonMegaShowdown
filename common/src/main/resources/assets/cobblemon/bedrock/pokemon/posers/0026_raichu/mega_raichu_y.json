@@ -1,0 +1,70 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [-0.2, 0.09, 0],
+  "profileScale": 0.65,
+  "profileTranslation": [0.0, 0.75, 0.0],
+  "rootBone": "raichu",
+  "animations": {
+    "faint": "q.bedrock_primary('mega_raichu_y', 'faint', q.curve('one'))",
+    "recoil": "q.bedrock_stateful('mega_raichu_y', 'recoil')",
+    "cry": "q.bedrock_stateful('mega_raichu_y', 'cry')",
+    "special": "q.bedrock_primary('mega_raichu_y', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('mega_raichu_y', 'battle_cry', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head_ai', 1, 1, 10, -30, 30, -30)", "q.bedrock('mega_raichu_y', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('mega_raichu_y', 'blink')"],
+        "namedAnimations": {
+            "cry": "q.bedrock_primary('mega_raichu_y', 'battle_cry', q.curve('symmetrical_wide'))"
+          }
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "animations": ["q.look('head_ai', 1, 1, 10, -30, 30, -30)", "q.bedrock('mega_raichu_y', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('mega_raichu_y', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "isTouchingWater": false,
+      "animations": ["q.look('head_ai', 1, 1, 10, -30, 30, -30)", "q.bedrock('mega_raichu_y', 'ground_walk')"],
+      "quirks": ["q.bedrock_quirk('mega_raichu_y', 'blink')"]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('mega_raichu_y', 'sleep')"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
+    }, 
+    "surface-float": {
+      "poseTypes": ["STAND","FLOAT"],
+      "isTouchingWater": true,
+      "isBattle": false,
+      "animations": ["q.look('head_ai', 1, 1, 10, -30, 30, -30)", "q.bedrock('mega_raichu_y', 'water_surface_idle')"],
+      "quirks": ["q.bedrock_quirk('mega_raichu_y', 'blink')"],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [0, 7, 0]
+        }
+      ]
+    },
+    "surface-swim": {
+      "poseTypes": ["WALK","SWIM"],
+      "isTouchingWater": true,
+      "animations": ["q.look('head_ai', 1, 1, 10, -30, 30, -30)", "q.bedrock('mega_raichu_y', 'water_surface_swim')"],
+      "quirks": ["q.bedrock_quirk('mega_raichu_y', 'blink')"],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [0, 7, 0]
+        }
+      ]
+    }
+  }
+}
