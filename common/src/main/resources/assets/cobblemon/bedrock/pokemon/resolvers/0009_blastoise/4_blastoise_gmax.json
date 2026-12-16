@@ -1,0 +1,49 @@
+{
+  "species": "cobblemon:blastoise",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": ["gmax"],
+      "poser": "cobblemon:blastoisegmax",
+      "model": "cobblemon:gmaxblastoise.geo",
+      "texture": "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": ["gmax", "shiny"],
+      "texture": "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax_shiny.png"
+    },
+    {
+      "aspects": ["gmax", "cosmetic_item-black_glasses"],
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax_triangleglasses.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["gmax", "cosmetic_item-wise_glasses"],
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax_circleglasses.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["gmax", "alpha_eyes"],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

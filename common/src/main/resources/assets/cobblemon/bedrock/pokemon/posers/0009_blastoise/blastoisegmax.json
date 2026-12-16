@@ -1,27 +1,22 @@
 {
-  "portraitScale": 1.3,
-  "portraitTranslation": [
-    -0.7,
-    2.1,
-    0
-  ],
+  "portraitScale": 1.2,
+  "portraitTranslation": [-1.2, 1.2, 0],
   "profileScale": 0.45,
-  "profileTranslation": [
-    -0.1,
-    1.0,
-    0
-  ],
+  "profileTranslation": [-0.3, 1.0, 0],
   "rootBone": "blastoise",
   "animations": {
+    "faint": "q.bedrock_primary('blastoisegmax', 'faint', q.curve('one'))",
     "cry": "q.bedrock_stateful('blastoisegmax', 'cry')",
-    "recoil": "q.bedrock_stateful('blastoisegmax', 'recoil')"
+    "recoil": "q.bedrock_stateful('blastoisegmax', 'recoil')",
+    "physical": "q.bedrock_primary('blastoisegmax', 'battle_cry', q.curve('one'))",
+    "special": "q.bedrock_primary('blastoisegmax', 'battle_cry', q.curve('one'))",
+    "status": "q.bedrock_primary('blastoisegmax', 'battle_cry', q.curve('one'))",
+    "gmaxcannonade": "q.bedrock_primary('blastoisegmax', 'gmaxcannonade', q.curve('one'))"
   },
   "poses": {
     "battle-standing": {
       "poseTypes": [
-        "STAND",
-        "PORTRAIT",
-        "PROFILE"
+        "STAND"
       ],
       "isBattle": true,
       "animations": [
@@ -29,22 +24,143 @@
         "q.bedrock('blastoisegmax', 'battle_idle')"
       ],
       "quirks": [
-        "q.bedrock_quirk('blastoisegmax', 'blink')"
+        "q.bedrock_quirk('blastoisegmax', 'blink')",
+        "q.bedrock_quirk('blastoisegmax', q.array('quirk_battle', 'quirk', 'quirk_2', 'quirk_3'), 30, 60, 1)"
       ]
     },
-    "standing": {
-      "poseTypes": [
-        "STAND",
-        "NONE"
+    "run-jump": {
+      "poseTypes": ["STAND", "WALK"],
+      "condition": "q.is_ridden && q.in_air && q.is_sprinting",
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('blastoisegmax', 'ride_run_jump')"
       ],
+      "quirks": [
+        "q.bedrock_quirk('blastoisegmax', 'blink')"
+      ],
+      "transformTicks": 2,
+      "transformToTicks": 2
+    },
+    "walk-jump": {
+      "poseTypes": ["STAND", "WALK"],
+      "condition": "q.is_ridden && q.in_air && !q.is_sprinting",
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('blastoisegmax', 'ride_walk_jump')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('blastoisegmax', 'blink')"
+      ],
+      "transformTicks": 2,
+      "transformToTicks": 2
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
       "isBattle": false,
+      "isTouchingWater": false,
       "animations": [
         "q.look('head_ai')",
         "q.bedrock('blastoisegmax', 'ground_idle')"
       ],
       "quirks": [
+        "q.bedrock_quirk('blastoisegmax', 'blink')",
+        "q.bedrock_quirk('blastoisegmax', q.array('quirk', 'quirk_2', 'quirk_3'), 30, 60, 1)"
+      ]
+    },
+    "walk": {
+      "poseTypes": ["WALK"],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "condition": "q.has_entity ? !q.in_air && !q.is_sprinting : 1.0",
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('blastoisegmax', 'ground_walk')"
+      ],
+      "transformTicks": 5,
+      "transformToTicks": 5
+    },
+    "run": {
+      "poseTypes": ["WALK"],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "condition": "q.has_entity ? !q.in_air && q.is_sprinting : 0.0",
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('blastoisegmax', 'ground_run')"
+      ],
+      "transformTicks": 5,
+      "transformToTicks": 5
+    },
+    "surfacewater-float": {
+      "poseTypes": ["STAND", "FLOAT"],
+      "condition": "!q.is_ridden",
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('blastoisegmax', 'surfacewater_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('blastoisegmax', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [0, 21, 0]
+        }
+      ],
+      "transformTicks": 5,
+      "transformToTicks": 5
+    },
+    "surfacewater-swim": {
+      "poseTypes": ["WALK", "SWIM"],
+      "condition": "!q.is_ridden",
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('blastoisegmax', 'surfacewater_swim')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('blastoisegmax', 'blink')"
+      ],
+      "transformedParts": [
+        {
+          "part": "body",
+          "position": [0, 21, 0]
+        }
+      ],
+      "transformTicks": 5,
+      "transformToTicks": 5
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('blastoisegmax', 'water_idle')"],
+      "quirks": [
         "q.bedrock_quirk('blastoisegmax', 'blink')"
       ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('blastoisegmax', 'water_swim')"],
+      "quirks": [
+        "q.bedrock_quirk('blastoisegmax', 'blink')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "animations": ["q.bedrock('blastoisegmax', 'sleep')"]
     }
   }
 }
