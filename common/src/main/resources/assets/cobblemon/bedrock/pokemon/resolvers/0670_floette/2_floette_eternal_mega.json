@@ -3,21 +3,34 @@
   "order": 2,
   "variations": [
     {
-      "aspects": [
-        "flower-eternal",
-        "mega"
-      ],
+      "aspects": ["flower-eternal", "mega"],
       "poser": "cobblemon:floette_eternal_mega",
       "model": "cobblemon:floette_eternal_mega.geo",
-      "texture": "cobblemon:textures/pokemon/0670_floette/floette_eternal_mega.png"
+      "texture": "cobblemon:textures/pokemon/0670_floette/floette_eternal_mega.png",
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0670_floette/floette_flower_eternal_mega.png"
+        }
+      ]
     },
     {
-      "aspects": [
-        "flower-eternal",
-        "mega",
-        "shiny"
-      ],
-      "texture": "cobblemon:textures/pokemon/0670_floette/floette_eternal_mega_shiny.png"
+      "aspects": ["flower-eternal", "mega", "shiny"],
+      "texture": "cobblemon:textures/pokemon/0670_floette/floette_eternal_mega_shiny.png",
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0670_floette/floette_flower_eternal_mega_shiny.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["alpha_eyes", "flower-eternal", "mega"],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0670_floette/floette_eternal_mega_alpha.png",
+          "emissive": true
+        }
+      ]
     }
   ]
 }
