@@ -1,8 +1,9 @@
 # 1.4.1+1.8.4+1.21.1-release
 ### General:
 - Added full Type Null & Silvally remodels with new animations _(by Quinn)_
+- Updated Gmax Grimmsnarl animations, model & texture _(by Asura, Virus & me)_
 - Added animations, sounds & particles for Ultra Burst & "Light That Burns The Sky" _(by Quinn & Trey)_
-- Updated some animations, models, data & particles for Gmax Blastoise & Mega Raichu X & Y _(by Quinn)_
+- Updated some animations, models, data & particles for Kyogre (base & primal), Gmax Blastoise & Mega Raichu X & Y _(by Quinn)_
 
 ### Fixes & Miscellaneous:
 - Fixed Heatrans size & hitbox values

@@ -9,15 +9,11 @@
       "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal.png",
       "layers": [
         {
-          "name": "translucent",
-          "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_translucent.png",
-          "translucent": true,
-          "translucent_cull": true
-        },
-        {
           "name": "emissive",
           "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_emissive.png",
-          "emissive": true
+          "emissive": true,
+          "translucent": true,
+          "translucent_cull": true
         }
       ]
     },
@@ -26,15 +22,11 @@
       "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_shiny.png",
       "layers": [
         {
-          "name": "translucent",
-          "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_translucent.png",
-          "translucent": true,
-          "translucent_cull": true
-        },
-        {
           "name": "emissive",
           "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_emissive_shiny.png",
-          "emissive": true
+          "emissive": true,
+          "translucent": true,
+          "translucent_cull": true
         }
       ]
     },

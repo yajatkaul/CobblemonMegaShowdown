@@ -3,19 +3,14 @@
   "order": 1,
   "variations": [
     {
-      "aspects": [
-        "gmax"
-      ],
+      "aspects": ["gmax"],
       "poser": "cobblemon:grimmsnarl_gmax",
       "model": "cobblemon:grimmsnarl_gmax.geo",
       "texture": "cobblemon:textures/pokemon/0861_grimmsnarl/grimmsnarl_gmax.png",
       "layers": []
     },
     {
-      "aspects": [
-        "gmax",
-        "shiny"
-      ],
+      "aspects": ["gmax", "shiny"],
       "texture": "cobblemon:textures/pokemon/0861_grimmsnarl/grimmsnarl_gmax_shiny.png"
     }
   ]

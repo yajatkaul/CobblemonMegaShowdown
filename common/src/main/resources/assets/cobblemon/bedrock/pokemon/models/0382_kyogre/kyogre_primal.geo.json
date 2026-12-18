@@ -3,21 +3,21 @@
 	"minecraft:geometry": [
 		{
 			"description": {
-				"identifier": "geometry.unknown",
+				"identifier": "geometry.kyogre_primal",
 				"texture_width": 512,
 				"texture_height": 512,
 				"visible_bounds_width": 15,
-				"visible_bounds_height": 3.5,
-				"visible_bounds_offset": [0, 1.25, 0]
+				"visible_bounds_height": 5,
+				"visible_bounds_offset": [0, 1.5, 0]
 			},
 			"bones": [
 				{
-					"name": "kyogre_primal",
+					"name": "kyogre",
 					"pivot": [0, 0, 0]
 				},
 				{
 					"name": "locator_root",
-					"parent": "kyogre_primal",
+					"parent": "kyogre",
 					"pivot": [0, 0, 0],
 					"locators": {
 						"root": [0, 0, 0]
@@ -25,7 +25,7 @@
 				},
 				{
 					"name": "locator_top",
-					"parent": "kyogre_primal",
+					"parent": "kyogre",
 					"pivot": [0, 34, 0],
 					"locators": {
 						"top": [0, 34, 0]
@@ -33,7 +33,7 @@
 				},
 				{
 					"name": "body",
-					"parent": "kyogre_primal",
+					"parent": "kyogre",
 					"pivot": [0, 0, 0]
 				},
 				{
@@ -62,43 +62,83 @@
 					]
 				},
 				{
-					"name": "locator_seat_5",
+					"name": "locator_seat_10",
+					"parent": "torso",
+					"pivot": [-10, 22, 11],
+					"locators": {
+						"seat_10": [-10, 22, 11]
+					}
+				},
+				{
+					"name": "locator_seat_9",
+					"parent": "torso",
+					"pivot": [0, 22, 19],
+					"locators": {
+						"seat_9": [0, 22, 19]
+					}
+				},
+				{
+					"name": "locator_seat_8",
 					"parent": "torso",
 					"pivot": [10, 22, 11],
 					"locators": {
-						"seat_5": [10, 22, 11]
+						"seat_8": [10, 22, 11]
+					}
+				},
+				{
+					"name": "locator_seat_7",
+					"parent": "torso",
+					"pivot": [10, 22, -3],
+					"locators": {
+						"seat_7": [10, 22, -3]
+					}
+				},
+				{
+					"name": "locator_seat_6",
+					"parent": "torso",
+					"pivot": [0, 22, 5],
+					"locators": {
+						"seat_6": [0, 22, 5]
+					}
+				},
+				{
+					"name": "locator_seat_5",
+					"parent": "torso",
+					"pivot": [-10, 22, -3],
+					"locators": {
+						"seat_5": [-10, 22, -3]
 					}
 				},
 				{
 					"name": "locator_seat_4",
 					"parent": "torso",
-					"pivot": [-10, 22, 11],
+					"pivot": [10, 22, -18],
 					"locators": {
-						"seat_4": [-10, 22, 11]
+						"seat_4": [10, 22, -18]
 					}
 				},
 				{
 					"name": "locator_seat_3",
 					"parent": "torso",
-					"pivot": [10, 22, -3],
+					"pivot": [0, 22, -9],
 					"locators": {
-						"seat_3": [10, 22, -3]
+						"seat_3": [0, 22, -9]
 					}
 				},
 				{
 					"name": "locator_seat_2",
 					"parent": "torso",
-					"pivot": [-10, 22, -3],
+					"pivot": [-10, 22, -17],
 					"locators": {
-						"seat_2": [-10, 22, -3]
+						"seat_2": [-10, 22, -17]
 					}
 				},
 				{
 					"name": "locator_seat_1",
 					"parent": "torso",
-					"pivot": [0, 22, -16],
+					"pivot": [0, 22, -22],
 					"locators": {
-						"seat_1": [0, 22, -16]
+						"seat_1": [0, 22, -22]
 					}
 				},
 				{

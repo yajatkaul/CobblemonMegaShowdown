@@ -34,8 +34,8 @@
   "baseFriendship": 0,
   "baseScale": 1.5,
   "hitbox": {
-    "width": 4.8,
-    "height": 2,
+    "width": 3.2,
+    "height": 1.75,
     "fixed": false
   },
   "behaviour": {
@@ -97,7 +97,7 @@
           "JUMP": "25-45",
           "SKILL": "30-50",
           "SPEED": "20-40",
-          "STAMINA": "0-0"
+          "STAMINA": "1-1"
         }
       },
       "LIQUID": {
@@ -110,6 +110,17 @@
           "SPEED": "55-85",
           "STAMINA": "80-135"
         }
+      },
+      "LAND": {
+        "key": "cobblemon:land/horse",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "5-10",
+          "JUMP": "40-50",
+          "SKILL": "10-20",
+          "SPEED": "20-30",
+          "STAMINA": "50-60"
+        }
       }
     },
     "seats": [
@@ -118,6 +129,12 @@
       },
       {
         "locator": "seat_2"
+      },
+      {
+        "locator": "seat_3"
+      },
+      {
+        "locator": "seat_4"
       }
     ]
   },
@@ -259,10 +276,10 @@
       "dynamaxBlocked": true,
       "evolutions": [],
       "battleOnly": true,
-      "baseScale": 2,
+      "baseScale": 1.9,
       "hitbox": {
-        "width": 4.8,
-        "height": 2,
+        "width": 3.2,
+        "height": 1.75,
         "fixed": false
       },
       "behaviour": {
@@ -310,22 +327,33 @@
               }
             ],
             "stats": {
-              "ACCELERATION": "75-100",
-              "JUMP": "25-45",
-              "SKILL": "30-50",
-              "SPEED": "20-40",
-              "STAMINA": "0-0"
+              "ACCELERATION": "95-120",
+              "JUMP": "45-65",
+              "SKILL": "50-70",
+              "SPEED": "40-60",
+              "STAMINA": "1-1"
             }
           },
           "LIQUID": {
             "key": "cobblemon:liquid/dolphin",
             "rideSounds": [],
             "stats": {
-              "ACCELERATION": "55-85",
-              "JUMP": "30-65",
-              "SKILL": "10-40",
-              "SPEED": "55-85",
-              "STAMINA": "80-135"
+              "ACCELERATION": "75-115",
+              "JUMP": "50-85",
+              "SKILL": "30-60",
+              "SPEED": "70-100",
+              "STAMINA": "100-155"
+            }
+          },
+          "LAND": {
+            "key": "cobblemon:land/horse",
+            "rideSounds": [],
+            "stats": {
+              "ACCELERATION": "5-10",
+              "JUMP": "50-60",
+              "SKILL": "10-20",
+              "SPEED": "30-40",
+              "STAMINA": "50-60"
             }
           }
         },
@@ -344,6 +372,21 @@
           },
           {
             "locator": "seat_5"
+          },
+          {
+            "locator": "seat_6"
+          },
+          {
+            "locator": "seat_7"
+          },
+          {
+            "locator": "seat_8"
+          },
+          {
+            "locator": "seat_9"
+          },
+          {
+            "locator": "seat_10"
           }
         ]
       }
