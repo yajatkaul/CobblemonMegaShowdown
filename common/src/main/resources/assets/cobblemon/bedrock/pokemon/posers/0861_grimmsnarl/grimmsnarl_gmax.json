@@ -1,27 +1,21 @@
 {
   "portraitScale": 0.68,
-  "portraitTranslation": [
-    -0.3,
-    4.17,
-    0
-  ],
+  "portraitTranslation": [-0.3, 4.17, 0],
   "profileScale": 0.19,
-  "profileTranslation": [
-    0.00,
-    1.5,
-    0
-  ],
+  "profileTranslation": [0.00, 1.5, 0],
   "rootBone": "grimmsnarl",
+  "animations": {
+    "faint": "q.bedrock_primary('grimmsnarl_gmax', 'faint', q.curve('one'))",
+    "recoil": "q.bedrock_stateful('grimmsnarl_gmax', 'recoil')",
+    "cry": "q.bedrock_primary('grimmsnarl_gmax', 'cry', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('grimmsnarl_gmax', 'cry', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('grimmsnarl_gmax', 'cry', q.curve('symmetrical_wide'))"
+  },
   "poses": {
     "standing": {
-      "poseTypes": [
-        "STAND",
-        "NONE",
-        "PORTRAIT",
-        "PROFILE"
-      ],
+      "poseTypes": ["STAND", "NONE", "WALK", "PORTRAIT", "PROFILE"],
       "animations": [
-        "q.look('head_ai')",
+        "q.look('head')",
         "q.bedrock('grimmsnarl_gmax', 'ground_idle')"
       ]
     }
