@@ -1,1 +1,34 @@
-{"portraitScale":1.2,"portraitTranslation":[-0.85,0.5,0],"profileScale":0.55,"profileTranslation":[0,0.85,0],"poses":{"standing":{"poseName":"standing","transformTicks":10,"poseTypes":["STAND","NONE","PORTRAIT","PROFILE"],"animations":["bedrock(heatran, ground_idle)"],"quirks":[]},"walking":{"poseName":"walking","transformTicks":10,"poseTypes":["WALK"],"animations":["bedrock(heatran, ground_walk)"]}}}
+{
+    "portraitScale":0.7,
+    "portraitTranslation":[
+        -0.6,
+        1.1,
+        0
+    ],
+    "profileScale":0.3,
+    "profileTranslation":[
+        0,
+        1.2,
+        0
+    ],
+    "poses":{
+        "standing":{
+            "poseName":"standing",
+            "transformTicks":10,
+            "poseTypes":[
+                "STAND",
+                "NONE",
+                "PORTRAIT",
+                "PROFILE"
+            ],
+            "animations":["bedrock(heatran, ground_idle)"],
+            "quirks":[]
+        },
+        "walking":{
+            "poseName":"walking",
+            "transformTicks":10,
+            "poseTypes":["WALK"],
+            "animations":["bedrock(heatran, ground_walk)"]
+        }
+    }
+}
