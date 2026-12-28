@@ -7,9 +7,13 @@
 
 ### Fixes & Miscellaneous:
 - Fixed Heatrans size & hitbox values
+- Adjusted Heatrans hitbox & behaviour
+- Made Mega Delphoxs' flames emissive
 - Added glasses cosmetics for Gmax Blastoise
 - Reordered all species additions to uniform format
 - Added all the missing cosmetics for Mega Raichu X & Y
+- Fixed Scolipite & Beedrillite recipes being exactly the same
+- Updated Portraits for Heatran & Terapagos _(Stellar & Terastal)_
 - Separated Baxcalibur additions into base & mega for compatibility
 - Fixed Meteorid Ores using the evolution blocks rather than ores tags
 - Removed drops from Virizion _(ATMs custom drops were still included)_
