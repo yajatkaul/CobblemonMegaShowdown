@@ -1,5 +1,6 @@
 # 1.4.1+1.8.4+1.21.1-release
 ### General:
+- Added Mega Tatsugiris official ability "Special Order"
 - Ported Heatran & Tatsugiri Megas from Navas ZA Megas to MSD
 - Added full Type Null & Silvally remodels with new animations _(by Quinn)_
 - Updated Gmax Grimmsnarl animations, model & texture _(by Asura, Virus & me)_
