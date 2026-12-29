@@ -206,7 +206,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("BEB")
                 .pattern("BGB")
                 .pattern("BDB")
-                .define('B', MegaShowdownItems.STEEL_TERA_SHARD.get())
+                .define('B', MegaShowdownItems.STELLAR_TERA_SHARD.get())
                 .define('D', CobblemonItems.UPGRADE)
                 .define('E', Items.DIAMOND)
                 .define('G', Items.CALIBRATED_SCULK_SENSOR)
