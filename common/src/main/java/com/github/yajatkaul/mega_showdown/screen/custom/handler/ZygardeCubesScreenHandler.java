@@ -14,11 +14,14 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.NotNull;
 
+import java.util.Objects;
+
 public class ZygardeCubesScreenHandler extends AbstractContainerMenu {
     private final ItemStack cube;
     private final InventoryStorage inventoryStorage;
     private final SimpleContainer cubeInv;
     private final Level level;
+    private InventoryStorage lastSaved;
 
     public ZygardeCubesScreenHandler(int id, Inventory inv) {
         this(id, inv, ItemStack.EMPTY, null);
@@ -33,6 +36,8 @@ public class ZygardeCubesScreenHandler extends AbstractContainerMenu {
 
         if (level != null) {
             this.cubeInv = inventoryStorage.getInventory(level.registryAccess());
+            this.lastSaved = cube.get(MegaShowdownDataComponents.INVENTORY.get());
+            if (!cube.isEmpty()) this.cubeInv.addListener(container -> save());
         } else {
             this.cubeInv = new SimpleContainer(2);
         }
@@ -86,15 +91,22 @@ public class ZygardeCubesScreenHandler extends AbstractContainerMenu {
 
     @Override
     public boolean stillValid(Player player) {
-        return true;
+        return isCarriedBy(player) && Objects.equals(this.lastSaved, this.cube.get(MegaShowdownDataComponents.INVENTORY.get()));
     }
 
-    @Override
-    public void removed(Player player) {
-        super.removed(player);
-        if (level != null) {
-            this.cube.set(MegaShowdownDataComponents.INVENTORY.get(), this.inventoryStorage.save(level.registryAccess(), this.cubeInv));
+    private boolean isCarriedBy(Player player) {
+        if (this.cube.isEmpty()) return false;
+
+        Inventory inventory = player.getInventory();
+        for (int i = 0; i < inventory.getContainerSize(); i++) {
+            if (inventory.getItem(i) == this.cube) return true;
         }
+        return false;
+    }
+
+    private void save() {
+        this.lastSaved = this.inventoryStorage.save(level.registryAccess(), this.cubeInv);
+        this.cube.set(MegaShowdownDataComponents.INVENTORY.get(), this.lastSaved);
     }
 
     private void addPlayerInventory(Inventory playerInventory) {

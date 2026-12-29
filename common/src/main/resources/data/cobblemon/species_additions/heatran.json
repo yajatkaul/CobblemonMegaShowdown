@@ -1,10 +1,37 @@
 {
-  "target": "cobblemon:heatran",
   "implemented": true,
-  "baseScale": 0.8,
+  "target": "cobblemon:heatran",
+  "baseScale": 1,
   "hitbox": {
-    "width": 3.15,
-    "height": 2.55,
+    "width": 3.0,
+    "height": 2.7,
     "fixed": false
-  }
+  },
+  "behaviour": {
+    "fireImmune": true,
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "walkSpeed": 0.2,
+        "avoidsLand": false
+      },
+      "swim": {
+        "hurtByLava": false,
+        "avoidsWater": true,
+        "canSwimInLava": true,
+        "canSwimInWater": false,
+        "canBreatheUnderlava": true,
+        "canBreatheUnderwater": false
+      },
+      "fly": {
+        "canFly": false
+      }
+    },
+    "combat": {
+      "willFlee": false,
+      "willDefendSelf": true,
+      "willDefendOwner": true
+    }
+  }  
 }

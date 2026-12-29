@@ -13,8 +13,7 @@
         {
           "name": "emissive",
           "emissive": true,
-          "texture": "cobblemon:textures/pokemon/blank.png",
-          "translucent": true
+          "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_mega_emissive.png"
         }
       ]
     },
@@ -28,8 +27,7 @@
         {
           "name": "emissive",
           "emissive": true,
-          "texture": "cobblemon:textures/pokemon/blank.png",
-          "translucent": true
+          "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_mega_emissive.png"
         }
       ]
     },
