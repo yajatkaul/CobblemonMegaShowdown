@@ -41,7 +41,7 @@ public class MegaShowdownConfig {
     public static boolean teraHats = true;
     public static boolean legacyTeraEffect = false;
 
-    public static int likoPendentDuration = 72000;
+    public static int likoPendentDuration = 7200;
 
     public static int minBondingRequired = 200;
 
