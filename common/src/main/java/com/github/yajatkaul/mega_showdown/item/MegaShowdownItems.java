@@ -137,6 +137,8 @@ public class MegaShowdownItems {
     public static final RegistrySupplier<Item> GARCHOMPITE_Z = registerMegaStone("garchompite_z");
     public static final RegistrySupplier<Item> GOLISOPITE = registerMegaStone("golisopite");
     public static final RegistrySupplier<Item> LUCARIONITE_Z = registerMegaStone("lucarionite_z");
+    public static final RegistrySupplier<Item> TATSUGIRINITE = registerMegaStone("tatsugirinite");
+    public static final RegistrySupplier<Item> HEATRANITE = registerMegaStone("heatranite");
 
     public static final RegistrySupplier<Item> RED_ORB = registerFormChangeHeldHiddenItems(
             "red_orb",

@@ -99,8 +99,10 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(MegaShowdownItems.FALINKSITE.get());
         basicItem(MegaShowdownItems.ABSOLITE_Z.get());
         basicItem(MegaShowdownItems.LUCARIONITE_Z.get());
+        basicItem(MegaShowdownItems.TATSUGIRINITE.get());
         basicItem(MegaShowdownItems.BAXCALIBRITE.get());
         basicItem(MegaShowdownItems.GARCHOMPITE_Z.get());
+        basicItem(MegaShowdownItems.HEATRANITE.get());
         basicItem(MegaShowdownItems.GOLISOPITE.get());
 
         basicItem(MegaShowdownItems.NORMAL_TERA_SHARD.get());

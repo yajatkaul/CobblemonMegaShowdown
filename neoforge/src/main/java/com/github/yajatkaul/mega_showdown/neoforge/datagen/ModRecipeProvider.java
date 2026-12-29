@@ -203,15 +203,14 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_sunstone", has(CobblemonItems.SUN_STONE)).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, MegaShowdownItems.TERA_ORB.get())
-                .pattern("SES")
-                .pattern("GDG")
-                .pattern("SBS")
-                .define('S', Items.AMETHYST_SHARD)
-                .define('G', Items.GLOWSTONE_DUST)
-                .define('B', Items.BLAZE_POWDER)
-                .define('D', Items.DIAMOND)
-                .define('E', Items.ENDER_PEARL)
-                .unlockedBy("has_amethyst", has(Items.AMETHYST_SHARD)).save(recipeOutput);
+                .pattern("BEB")
+                .pattern("BGB")
+                .pattern("BDB")
+                .define('B', MegaShowdownItems.STEEL_TERA_SHARD.get())
+                .define('D', CobblemonItems.UPGRADE)
+                .define('E', Items.DIAMOND)
+                .define('G', Items.CALIBRATED_SCULK_SENSOR)
+                .unlockedBy("has_stellar_shard", has(MegaShowdownItems.STEEL_TERA_SHARD.get())).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, MegaShowdownItems.DNA_SPLICER.get())
                 .pattern(" BN")

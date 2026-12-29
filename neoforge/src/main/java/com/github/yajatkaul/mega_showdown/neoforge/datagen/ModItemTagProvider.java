@@ -193,7 +193,9 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .add(MegaShowdownItems.BAXCALIBRITE.get())
                 .add(MegaShowdownItems.GARCHOMPITE_Z.get())
                 .add(MegaShowdownItems.GOLISOPITE.get())
-                .add(MegaShowdownItems.LUCARIONITE_Z.get()
+                .add(MegaShowdownItems.HEATRANITE.get())
+                .add(MegaShowdownItems.LUCARIONITE_Z.get())
+                .add(MegaShowdownItems.TATSUGIRINITE.get()
                 );
 
         tag(MegaShowdownTags.Items.TERA_SHARD)
