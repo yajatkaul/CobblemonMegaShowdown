@@ -14,11 +14,14 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.NotNull;
 
+import java.util.Objects;
+
 public class TeraPouchScreenHandler extends AbstractContainerMenu {
     private final ItemStack pouch;
     private final InventoryStorage inventoryStorage;
     private final SimpleContainer teraInv;
     private final Level level;
+    private InventoryStorage lastSaved;
     private final int columns = 9;
     private final int rows = 2;
 
@@ -35,6 +38,8 @@ public class TeraPouchScreenHandler extends AbstractContainerMenu {
 
         if (level != null) {
             this.teraInv = inventoryStorage.getInventory(level.registryAccess());
+            this.lastSaved = pouch.get(MegaShowdownDataComponents.INVENTORY.get());
+            if (!pouch.isEmpty()) this.teraInv.addListener(container -> save());
         } else {
             this.teraInv = new SimpleContainer(rows * columns + 1);
         }
@@ -86,15 +91,22 @@ public class TeraPouchScreenHandler extends AbstractContainerMenu {
 
     @Override
     public boolean stillValid(Player player) {
-        return true;
+        return isCarriedBy(player) && Objects.equals(this.lastSaved, this.pouch.get(MegaShowdownDataComponents.INVENTORY.get()));
     }
 
-    @Override
-    public void removed(Player player) {
-        super.removed(player);
-        if (level != null) {
-            this.pouch.set(MegaShowdownDataComponents.INVENTORY.get(), this.inventoryStorage.save(level.registryAccess(), this.teraInv));
+    private boolean isCarriedBy(Player player) {
+        if (this.pouch.isEmpty()) return false;
+
+        Inventory inventory = player.getInventory();
+        for (int i = 0; i < inventory.getContainerSize(); i++) {
+            if (inventory.getItem(i) == this.pouch) return true;
         }
+        return false;
+    }
+
+    private void save() {
+        this.lastSaved = this.inventoryStorage.save(level.registryAccess(), this.teraInv);
+        this.pouch.set(MegaShowdownDataComponents.INVENTORY.get(), this.lastSaved);
     }
 
     private void addPlayerInventory(Inventory playerInventory) {
