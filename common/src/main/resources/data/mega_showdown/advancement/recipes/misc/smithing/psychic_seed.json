@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_terrain_extender": {
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblemon:terrain_extender"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mega_showdown:misc/smithing/psychic_seed"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_terrain_extender"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mega_showdown:misc/smithing/psychic_seed"
+    ]
+  }
+}

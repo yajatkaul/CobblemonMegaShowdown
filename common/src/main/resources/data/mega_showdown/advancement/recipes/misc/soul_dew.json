@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dragon_gem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblemon:dragon_gem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mega_showdown:misc/soul_dew"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dragon_gem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mega_showdown:misc/soul_dew"
+    ]
+  }
+}

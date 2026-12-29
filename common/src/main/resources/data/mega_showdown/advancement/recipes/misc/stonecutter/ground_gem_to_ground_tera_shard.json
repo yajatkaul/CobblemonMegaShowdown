@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ground_gem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblemon:ground_gem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mega_showdown:misc/stonecutter/ground_gem_to_ground_tera_shard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ground_gem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mega_showdown:misc/stonecutter/ground_gem_to_ground_tera_shard"
+    ]
+  }
+}

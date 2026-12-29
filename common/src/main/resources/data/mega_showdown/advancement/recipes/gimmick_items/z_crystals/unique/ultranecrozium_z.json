@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lunalium_z": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mega_showdown:lunalium_z"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_solganium_z": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mega_showdown:solganium_z"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mega_showdown:gimmick_items/z_crystals/unique/ultranecrozium_z"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lunalium_z",
+      "has_solganium_z"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mega_showdown:gimmick_items/z_crystals/unique/ultranecrozium_z"
+    ]
+  }
+}
