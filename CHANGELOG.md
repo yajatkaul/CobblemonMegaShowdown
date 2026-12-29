@@ -22,3 +22,4 @@
 - Removed leftover herd spawns _(Abomasnow, Burmy, Mothim, Snover, Wormadam)_
 - Removed all `"features": ["mega_evolution"]` entries _(redundant & compatibility improvements)_
 - Removed leftover additions _(Abomasnow, Burmy, Cramorant, Mewtwo, Minior, Mothim, Snover, Wormadam)_
+- Fixed likoPendent default timer value
