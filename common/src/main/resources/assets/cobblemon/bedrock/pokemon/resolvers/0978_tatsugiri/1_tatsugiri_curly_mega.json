@@ -1,0 +1,78 @@
+{
+  "species": "cobblemon:tatsugiri",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega", "tatsugiri-texture-curly"],
+      "poser": "cobblemon:tatsugiri_droopy_mega",
+      "model": "cobblemon:tatsugiri_curly_mega.geo",
+      "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": ["mega", "shiny", "tatsugiri-texture-curly"],
+      "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": ["mega", "tatsugiri-texture-stretchy"],
+      "poser": "cobblemon:tatsugiri_droopy_mega",
+      "model": "cobblemon:tatsugiri_stretchy_mega.geo",
+      "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": ["mega", "shiny", "tatsugiri-texture-stretchy"],
+      "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": ["mega", "tatsugiri-texture-droopy"],
+      "poser": "cobblemon:tatsugiri_droopy_mega",
+      "model": "cobblemon:tatsugiri_droopy_mega.geo",
+      "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": ["mega", "shiny", "tatsugiri-texture-droopy"],
+      "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny_emissive.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

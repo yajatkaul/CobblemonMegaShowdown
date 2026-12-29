@@ -17,6 +17,8 @@
   "cobblemon.ability.dragonize.desc": "This Pokemon's Normal-type moves become Dragon type and have 1.2x power.",
   "cobblemon.ability.piercingdrill": "Piercing Drill",
   "cobblemon.ability.piercingdrill.desc": "When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered.",
+  "cobblemon.ability.specialorder": "Special Order",
+  "cobblemon.ability.specialorder.desc": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
   "cobblemon.ability.spicyspray": "Spicy Spray",
   "cobblemon.ability.spicyspray.desc": "When the Pokémon takes damage from a move, it burns the attacker.",
   "cobblemon.ability.eelevate": "Eelevate",
