@@ -1,0 +1,21 @@
+{
+  "type":"cobblemon:cooking_pot",
+  "category":"foods",
+  "pattern":[
+    "bbb",
+    " a "
+  ],
+  "key":{
+    "a": {
+      "item":"mega_showdown:max_mushroom"
+    },
+    "b":{
+      "item":"cobblemon:exp_candy_s"
+    }
+  },
+  "result": {
+    "id":"mega_showdown:dynamax_candy"
+  },
+  "seasoningTag":"cobblemon:empty",
+  "seasoningProcessors":[]
+}

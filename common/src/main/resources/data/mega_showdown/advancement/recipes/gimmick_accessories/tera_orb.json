@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_stellar_tera_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mega_showdown:stellar_tera_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mega_showdown:gimmick_accessories/tera_orb"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_stellar_tera_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mega_showdown:gimmick_accessories/tera_orb"
+    ]
+  }
+}

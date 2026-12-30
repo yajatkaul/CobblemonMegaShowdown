@@ -1,0 +1,80 @@
+{
+  "target": "cobblemon:tatsugiri",
+  "forms": [
+    {
+      "name": "Mega",
+      "pokedex": ["cobblemon.species.tatsugiri-mega.desc"],
+      "abilities": ["specialorder", "h:specialorder"],
+      "labels": ["gen9", "mega"],
+      "aspects": ["mega", "tatsugiri-texture-curly"],
+      "battleOnly": true,
+      "dynamaxBlocked": true,
+      "baseStats": {
+        "hp": 68,
+        "attack": 65,
+        "defence": 90,
+        "special_attack": 135,
+        "special_defence": 125,
+        "speed": 92
+      },
+      "baseScale": 0.8,
+      "hitbox": {
+        "width": 2.5,
+        "height": 1.6,
+        "fixed": false
+      },
+      "height": 6,
+      "weight": 240
+    },
+    {
+      "name": "MegaS",
+      "pokedex": ["cobblemon.species.tatsugiri-stretchymega.desc"],
+      "abilities": ["specialorder", "h:specialorder"],
+      "labels": ["gen9", "mega"],
+      "aspects": ["mega", "tatsugiri-texture-stretchy"],
+      "battleOnly": true,
+      "dynamaxBlocked": true,
+      "baseStats": {
+        "hp": 68,
+        "attack": 65,
+        "defence": 90,
+        "special_attack": 135,
+        "special_defence": 125,
+        "speed": 92
+      },
+      "baseScale": 0.8,
+      "hitbox": {
+        "width": 2.5,
+        "height": 1.6,
+        "fixed": false
+      },
+      "height": 6,
+      "weight": 240
+    },
+    {
+      "name": "MegaD",
+      "pokedex": ["cobblemon.species.tatsugiri-droopymega.desc"],
+      "abilities": ["specialorder", "h:specialorder"],
+      "labels": ["gen9", "mega"],
+      "aspects": ["mega", "tatsugiri-texture-droopy"],
+      "battleOnly": true,
+      "dynamaxBlocked": true,
+      "baseStats": {
+        "hp": 68,
+        "attack": 65,
+        "defence": 90,
+        "special_attack": 135,
+        "special_defence": 125,
+        "speed": 92
+      },
+      "baseScale": 0.8,
+      "hitbox": {
+        "width": 2.5,
+        "height": 1.6,
+        "fixed": false
+      },
+      "height": 6,
+      "weight": 240
+    }
+  ]
+}

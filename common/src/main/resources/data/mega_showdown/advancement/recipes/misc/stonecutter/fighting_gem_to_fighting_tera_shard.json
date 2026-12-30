@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_fighting_gem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblemon:fighting_gem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mega_showdown:misc/stonecutter/fighting_gem_to_fighting_tera_shard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_fighting_gem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mega_showdown:misc/stonecutter/fighting_gem_to_fighting_tera_shard"
+    ]
+  }
+}
